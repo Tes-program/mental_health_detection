@@ -1,0 +1,66 @@
+# ==========================================
+# Python
+# ==========================================
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Data (large / generated)
+# ==========================================
+data/raw/
+data/processed/
+data/mental_health.db
+*.csv
+*.db
+*.sqlite
+
+# ==========================================
+# Model weights (downloaded at runtime)
+# ==========================================
+models/bertweet_mental_health/
+models/naive_bayes_model.pkl
+models/*.bin
+models/*.safetensors
+models/*.pt
+models/*.onnx
+
+# ==========================================
+# Scraping artefacts
+# ==========================================
+accounts.db
+cookies.txt
+
+# ==========================================
+# OS & Editor
+# ==========================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ==========================================
+# Notebooks checkpoints
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/

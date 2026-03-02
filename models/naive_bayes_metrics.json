@@ -1,0 +1,59 @@
+{
+  "accuracy": 0.471,
+  "precision_macro": 0.401,
+  "recall_macro": 0.8073,
+  "f1_macro": 0.3742,
+  "precision_weighted": 0.9118,
+  "recall_weighted": 0.471,
+  "f1_weighted": 0.5586,
+  "per_class": {
+    "neutral": {
+      "precision": 0.9980276134122288,
+      "recall": 0.4074074074074074,
+      "f1": 0.5786163522012578
+    },
+    "depression": {
+      "precision": 0.4148471615720524,
+      "recall": 0.9134615384615384,
+      "f1": 0.5705705705705706
+    },
+    "anxiety": {
+      "precision": 0.09235668789808917,
+      "recall": 0.9354838709677419,
+      "f1": 0.1681159420289855
+    },
+    "stress": {
+      "precision": 0.0989010989010989,
+      "recall": 0.972972972972973,
+      "f1": 0.17955112219451372
+    }
+  },
+  "confusion_matrix": [
+    [
+      506,
+      132,
+      280,
+      324
+    ],
+    [
+      0,
+      95,
+      5,
+      4
+    ],
+    [
+      0,
+      2,
+      29,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      36
+    ]
+  ],
+  "classification_report": "              precision    recall  f1-score   support\n\n     neutral       1.00      0.41      0.58      1242\n  depression       0.41      0.91      0.57       104\n     anxiety       0.09      0.94      0.17        31\n      stress       0.10      0.97      0.18        37\n\n    accuracy                           0.47      1414\n   macro avg       0.40      0.81      0.37      1414\nweighted avg       0.91      0.47      0.56      1414\n",
+  "model_name": "naive_bayes"
+}

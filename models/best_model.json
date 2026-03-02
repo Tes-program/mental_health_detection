@@ -1,0 +1,9 @@
+{
+  "best_model": "bertweet",
+  "naive_bayes_f1_macro": 0.3742,
+  "bertweet_f1_macro": 0.8543,
+  "naive_bayes_accuracy": 0.471,
+  "bertweet_accuracy": 0.9745,
+  "model_path": "models/bertweet_mental_health",
+  "model_type": "bertweet"
+}
