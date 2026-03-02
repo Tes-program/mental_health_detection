@@ -23,7 +23,7 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 MODEL_DIR = PROJECT_ROOT / "models" / "bertweet_mental_health"
 
 # Change this to your HuggingFace username
-DEFAULT_REPO = "Tes-program/bertweet-mental-health-ng"
+DEFAULT_REPO = "teslimodus/bertweet-mental-health-ng"
 
 
 def main():

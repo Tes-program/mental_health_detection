@@ -23,7 +23,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s â€” %(levelname)s â€
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 MODEL_DIR = PROJECT_ROOT / "models" / "bertweet_mental_health"
-DEFAULT_REPO = "Tes-program/bertweet-mental-health-ng"
+DEFAULT_REPO = "teslimodus/bertweet-mental-health-ng"
 
 
 def download_model(
